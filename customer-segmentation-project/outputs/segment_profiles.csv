@@ -1,0 +1,5 @@
+Cluster,Customers,Avg_Age,Avg_Family_Size,Avg_Work_Experience,Avg_Spending_Score_Num,Pct_Married,Pct_Graduated,Pct_Male,Pct_of_Base,Dominant_Spending_Tier,Dominant_Profession,Value_Score,Persona
+3,1929,55.17,2.3,5.17,1.33,69.98,63.66,0.0,23.9,Average,Artist,1.081,Segment 1: Established High-Value Individuals/Small HH (Female-skewed)
+1,2155,55.14,2.23,5.22,1.32,69.74,64.97,100.0,26.7,Average,Artist,1.073,Segment 2: Established High-Value Individuals/Small HH (Male-skewed)
+2,2133,34.44,3.37,2.81,0.29,32.44,0.0,54.34,26.4,Low,Artist,0.527,Segment 3: Emerging/Younger Value-Conscious Families
+0,1851,34.32,3.41,2.73,0.27,32.2,100.0,52.73,22.9,Low,Artist,0.516,Segment 4: Emerging/Younger Value-Conscious Families
